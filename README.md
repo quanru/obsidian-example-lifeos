@@ -1,6 +1,8 @@
 
 <p align="center">中文版本  |  <a title="English" href="https://github.com/quanru/obsidian-example-lifeos">English Version</a></p>
 
+**第一次用 Obsidian？** 这是 quanru 制作的免费中文示例库 Obsidian LifeOS。把每天的进展记进日记，周末再按项目回看。想试试 PARA 和周期笔记如何配合，可以先[下载中文示例库](https://lifeos.md/zh/guide/quick-start/download-vault.html)，单独打开，无需购买 LifeOS Pro。
+
 <a href="https://obsidian.md/blog/2024-goty-winners/">🔥LifeOS for Obsidian 荣获 2024 年 Obsidian 年度宝石奖最佳模板类别的季军🥉!</a>
 
 <a href="https://www.producthunt.com/posts/lifeos-template-for-obsidian?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-lifeos&#0045;template&#0045;for&#0045;obsidian" target="_blank">
