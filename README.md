@@ -1,6 +1,6 @@
 <p align="center"><strong>English</strong> | <a href="examples/zh-cn">简体中文</a> | <a href="examples/zh-tw">繁體中文</a> | <a href="examples/ja">日本語</a> | <a href="examples/de">Deutsch</a> | <a href="examples/es">Español</a> | <a href="examples/fr">Français</a> | <a href="examples/pt">Português</a> | <a href="examples/ar">العربية</a> | <a href="examples/ko">한국어</a></p>
 
-**New to Obsidian?** LifeOS for Obsidian is a free starter vault by quanru. Write daily notes and follow a project across days with PARA and periodic notes. [Open the English example](https://lifeos.md/guide/quick-start/download-vault.html) in a separate folder. You can try it without LifeOS Pro.
+**New to Obsidian?** LifeOS for Obsidian is a free starter vault by quanru. Write daily notes and follow a project across days with PARA and periodic notes. [Open the English example](https://lifeos.md/guide/quick-start/download-vault.html) in a separate folder. [Find your folders and note headings in 10 languages](vault-language-map.md).
 
 <a href="https://obsidian.md/blog/2024-goty-winners/">🔥 LifeOS for Obsidian won the third place 🥉 in the Best Templates category at the 2024 Obsidian Gems of the Year awards!</a>
 
