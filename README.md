@@ -44,6 +44,19 @@ Download the vault in your preferred language from the [latest release](https://
 - [LifeOS Português](https://github.com/quanru/obsidian-example-lifeos/releases/latest/download/LifeOS_PT.zip)
 - [LifeOS العربية](https://github.com/quanru/obsidian-example-lifeos/releases/latest/download/LifeOS_AR.zip)
 
+## Try a project in your language
+
+Each guide has two linked notes to copy into a separate blank vault. Use the daily note to record what changed. The examples cover different situations.
+
+- [Obsidian で引っ越しの採寸メモを残す。机は玄関を通る？](examples/ja/README.md)
+- [Fahrradwartung in Obsidian dokumentieren und eine Probefahrt auswerten](examples/de/README.md)
+- [Cómo preparar una clase en Obsidian y saber qué explicar de nuevo](examples/es/README.md)
+- [Organiser un déménagement de bibliothèque dans Obsidian sans perdre les séries](examples/fr/README.md)
+- [Como planejar uma horta comunitária no Obsidian sem contar a mesma muda duas vezes](examples/pt/README.md)
+- [Obsidian으로 합주를 준비할 때 악보 버전이 섞이지 않게 하는 법](examples/ko/README.md)
+- [用 Obsidian 排志工班表，三個人輪班怎麼還會空十五分鐘？](examples/zh-tw/README.md)
+- [كيف تنظّم تسجيل حكاية صوتية في Obsidian وتعرف أي مقطع يحتاج إلى إعادة؟](examples/ar/README.md)
+
 ## Troubleshooting the starter vault
 
 - [Why can't Obsidian find Daily.md? · 日记模板路径排查](daily-template-path.md)
