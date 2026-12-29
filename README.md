@@ -44,6 +44,11 @@ Download the vault in your preferred language from the [latest release](https://
 - [LifeOS Português](https://github.com/quanru/obsidian-example-lifeos/releases/latest/download/LifeOS_PT.zip)
 - [LifeOS العربية](https://github.com/quanru/obsidian-example-lifeos/releases/latest/download/LifeOS_AR.zip)
 
+## Troubleshooting the starter vault
+
+- [Why can't Obsidian find Daily.md? · 日记模板路径排查](daily-template-path.md)
+- [Why doesn't typing due show a suggestion? · 任务截止日期对照实验](task-due-date.md)
+
 ## Support
 
 - [🎮 Discord](https://discord.gg/HZGanKEkuZ)
