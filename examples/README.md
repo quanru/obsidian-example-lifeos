@@ -1,16 +1,31 @@
 # Multilingual open-source LifeOS vaults
 
-Choose `examples/<language>/LifeOS Vault` to explore the workflow, or `LifeOS Blank Vault` to start with your own notes. Supported languages: `en`, `zh-cn`, `zh-tw`, `de`, `es`, `fr`, `pt`, `ja`, `ko`, `ar`.
+Pick a language under `examples/`. The available folders are `en`, `zh-cn`, `zh-tw`, `de`, `es`, `fr`, `pt`, `ja`, `ko` and `ar`. Open one of its four vaults in Obsidian.
 
-Open the chosen folder as a vault in Obsidian. Install LifeOS 1.29.2 or newer (`periodic-para`) and Dataview from Community plugins and enable them. Read `INSTALL.md` and the localized starting guide. The free plugin works independently of Pro; quick capture, theme creation and native theme lists work without Dataview; task, record and resource queries require it.
+| Layout | With sample notes | For your own notes |
+| --- | --- | --- |
+| One folder of themes | `LifeOS Theme Vault` | `LifeOS Theme Blank Vault` |
+| Projects, Areas, Resources and Archives (PARA) | `LifeOS Vault` | `LifeOS Blank Vault` |
+
+For your first project, try the [English theme walkthrough](<en/LifeOS Theme Vault/Theme overview walkthrough.md>). To download a ZIP file, [choose your language](../README.md#download).
+
+Read `INSTALL.md` and the localized starting guide. Install [LifeOS](https://community.obsidian.md/plugins/periodic-para) and [Dataview](https://community.obsidian.md/plugins/dataview) from Community plugins. Enable them in the vault you opened. The 1.21.0 starter vaults require LifeOS 1.29.2 or newer. Quick capture, theme creation and native theme lists work without Dataview. Task, record and resource queries require it.
 
 The 1.19.0 packages remain compatible with LifeOS 1.28.2. Releases 1.28.1 and 1.28.2 changed capture behavior and layout without changing starter templates or folder settings. Updating the plugin does not require replacing an existing vault.
 
 The template language is recorded in `.lifeos/template-profile.json`. Changing the display language does not rename existing notes or convert their content. Initialization adds missing files and preserves edits. Each generated vault has localized folder paths and section headers in its LifeOS settings.
 
+## License
+
+The original sample notes and Markdown templates by quanru in the four starter vaults for each language are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [the license notice](../LICENSE.md) for attribution examples and exclusions. Software, settings and themes are outside this grant.
+
+本目录中各语言四种示例库内由 quanru 原创的示例笔记与 Markdown 模板采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。允许复制、修改、分享和商用。公开分享时请注明作者、来源、许可链接及所作修改。软件、配置和主题另有适用条款。详见[授权范围和署名示例](../LICENSE.md)。
+
 ## Maintenance
 
-`i18n/starter.json` is an export of public open-source starter content, maintained independently of Pro. Before refreshing it, choose a published plugin tag and use a clean source snapshot of that tag. Do not export an unrelated checkout with uncommitted changes. Record the tag and commit in the verification notes.
+Update the root `LICENSE.md` first if the content license changes. The generator copies it into each vault, and the packaging check rejects a missing or stale notice.
+
+`i18n/starter.json` is an export of public open-source starter content. Before refreshing it, choose a published plugin tag and use a clean source snapshot of that tag. Do not export an unrelated checkout with uncommitted changes. Record the tag and commit in the verification notes.
 
 To refresh it after the plugin’s starter templates have been released, run from that source snapshot:
 
@@ -34,7 +49,7 @@ A plugin patch that only changes capture interaction, styling, or bug fixes does
 
 ## Open-source plugin compatibility
 
-Use LifeOS 1.29.2 or newer. New generated starter queries use `LifeOSOpen` so they select the open-source implementation when Pro is also installed. Existing notes are not rewritten. Choose `LifeOS Theme Vault` for a working theme example or `LifeOS Theme Blank Vault` to start with your own content.
+Use LifeOS 1.29.2 or newer. New generated starter queries use `LifeOSOpen` to select the open-source implementation. Existing notes are not rewritten. Choose `LifeOS Theme Vault` for a working theme example or `LifeOS Theme Blank Vault` to start with your own content.
 
 The plugin ribbon provides Quick capture. Plain records do not require a theme or Dataview; aggregation queries require Dataview. Theme indexes need a `tags` property.
 

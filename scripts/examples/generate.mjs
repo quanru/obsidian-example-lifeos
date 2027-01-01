@@ -8,6 +8,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const starter = JSON.parse(fs.readFileSync(path.join(root, 'i18n/starter.json'), 'utf8'));
 const install = JSON.parse(fs.readFileSync(path.join(root, 'i18n/install.json'), 'utf8'));
 const validate = process.argv.includes('--check');
+const licenseNotice = fs.readFileSync(path.join(root, 'LICENSE.md'), 'utf8');
+assert(licenseNotice.includes('https://creativecommons.org/licenses/by/4.0/'), 'Missing CC BY 4.0 notice');
 const index = { schemaVersion: 1, source: 'Open-source LifeOS starter templates', languages: {} };
 let checked = 0;
 // Keep the original English and Chinese starter vaults on the same default.
@@ -68,6 +70,8 @@ for (const [locale, language] of Object.entries(starter.languages)) {
     }
     files.set('.obsidian/daily-notes.json', JSON.stringify({ folder: settings.periodicNotesPath, format: 'YYYY/[Daily]/MM/YYYY-MM-DD', template: `${settings.periodicNotesPath}/Templates/Daily.md` }, null, 2) + '\n');
     files.set('INSTALL.md', '# LifeOS\n\n' + install[locale].slice(0, 3).map((line, index) => `${index + 1}. ${line}`).join('\n') + '\n\n' + install[locale][3] + '\n');
+    // A single vault can be copied out of the language archive on its own.
+    files.set('LICENSE.md', licenseNotice);
     for (const [relative, contents] of files) {
       const file = path.join(target, relative);
       if (validate) assert.equal(fs.readFileSync(file, 'utf8'), contents, `Stale generated file: ${file}`);

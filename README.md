@@ -1,6 +1,12 @@
 <p align="center"><strong>English</strong> | <a href="examples/zh-cn">简体中文</a> | <a href="examples/zh-tw">繁體中文</a> | <a href="examples/ja">日本語</a> | <a href="examples/de">Deutsch</a> | <a href="examples/es">Español</a> | <a href="examples/fr">Français</a> | <a href="examples/pt">Português</a> | <a href="examples/ar">العربية</a> | <a href="examples/ko">한국어</a></p>
 
-**New to Obsidian?** LifeOS for Obsidian is a free starter vault by quanru. Write daily notes and follow a project across days with PARA and periodic notes. [Open the English example](https://lifeos.md/guide/quick-start/download-vault.html) in a separate folder. [Find your folders and note headings in 10 languages](vault-language-map.md).
+# LifeOS for Obsidian
+
+LifeOS for Obsidian is a free, open-source starter vault by quanru. Capture a task in a daily note and find it later from the project it belongs to. Choose a simple folder of themes or combine PARA with periodic notes.
+
+[Download the English starter ZIP](https://github.com/quanru/obsidian-example-lifeos/releases/latest/download/LifeOS.zip) · [Choose another language](#download) · [Find the localized folder names](vault-language-map.md)
+
+Want to try Obsidian without plugins? [Review a meetup in eight Markdown notes](https://lifeos.md/guide/quick-start/meetup). Compare the room capacity with the guest list and decide whether the booking is confirmed. You can also check an answer from Claude Code or Codex against the original notes.
 
 <a href="https://obsidian.md/blog/2024-goty-winners/">🔥 LifeOS for Obsidian won the third place 🥉 in the Best Templates category at the 2024 Obsidian Gems of the Year awards!</a>
 
@@ -12,24 +18,32 @@
 </a>
 <a href="https://trendshift.io/repositories/7903" target="_blank"><img src="https://trendshift.io/api/badge/repositories/7903" alt="quanru%2Fobsidian-example-LifeOS | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-This is the **open-source LifeOS example vault**, for the free [LifeOS plugin](https://github.com/quanru/obsidian-lifeos). The current starter packages support ten languages: English, Simplified Chinese, Traditional Chinese, German, Spanish, French, Portuguese, Japanese, Korean, and Arabic.
+## License for the starter vaults
 
-Each language includes **LifeOS Vault** (with a small working example) and **LifeOS Blank Vault** (templates and folder structure for your own notes). Open one vault folder in Obsidian, install **LifeOS** and **Dataview** from Community plugins, then open the local starting guide. Folder names, templates, and plugin settings use the same language. No Pro resources or plugin binaries are bundled.
+You can copy, adapt and share the original sample notes and Markdown templates by quanru in [the starter vaults](examples/README.md), including commercially, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When sharing, credit quanru, link to the source and license, and note your changes. See [LICENSE.md](LICENSE.md) for the scope, exclusions and an example credit. Software and themes keep their own licenses.
 
-The older article-rich examples remain in the root and `i18n/` for reference. New starter packages live under [`examples/`](examples/README.md).
+## Which folder should I open?
 
-![](https://obsidian-life-os.pages.dev/plugin/periodic-para-plugin-en.png)
+Extract your language package, then choose **Open folder as vault** in Obsidian. Select one of the four folders inside.
 
-## Features
+| Layout | With sample notes | For your own notes |
+| --- | --- | --- |
+| One folder of themes | `LifeOS Theme Vault` | `LifeOS Theme Blank Vault` |
+| Projects, Areas, Resources and Archives (PARA) | `LifeOS Vault` | `LifeOS Blank Vault` |
 
-- LifeOS Basic: https://lifeos.vip/plugin/lifeos/life-os.html
-- **LifeOS Pro** : https://lifeos.vip/plugin/lifeos/life-os-pro.html
-- **DeepAsk AI for Obsidian** : https://lifeos.vip/plugin/deepask/deepask.html
-- **DeepAsk AI for Chrome** : https://chromewebstore.google.com/detail/deepask-ai/abhoenehflglmgbohaibihggedfcpcep
+Read `INSTALL.md` in the folder you chose. Install [LifeOS](https://community.obsidian.md/plugins/periodic-para) and [Dataview](https://community.obsidian.md/plugins/dataview) from Community plugins. Enable them in the vault you opened. Each ZIP contains templates and settings. The plugins are installed separately.
+
+## Try one task in the English example
+
+Open **LifeOS Theme Vault**. In `2026-10-15.md`, look for “Choose three public portfolio pieces.” Open `Themes/Launch a personal site/README.md` and find that task under **Open tasks**. The completed task “Define the site goal” stays in the daily note.
+
+[Follow the task step by step](https://lifeos.md/guide/free/task-management) · [Compare the four vaults](https://lifeos.md/guide/quick-start/download-vault) · [Read the plugin source](https://github.com/quanru/obsidian-lifeos)
+
+The current starter folders live under [examples](examples/README.md). The older notes in the repository root and `i18n/` remain available for reference.
 
 ## Download
 
-Release 1.21.0 provides ten language packages and requires LifeOS 1.29.2 or newer. Each ZIP includes PARA example and blank vaults plus plain-theme example and blank vaults. You can also open a vault directly under `examples/<language>/`.
+Release 1.21.0 provides ten language packages and requires LifeOS 1.29.2 or newer. The 1.21.0 ZIPs predate the [license notice](LICENSE.md). Each [current starter folder](examples/) includes a copy.
 
 Download the vault in your preferred language from the [latest release](https://github.com/quanru/obsidian-example-lifeos/releases/latest):
 
@@ -67,7 +81,6 @@ Each guide has two linked notes to copy into a separate blank vault. Use the dai
 - [🎮 Discord](https://discord.gg/HZGanKEkuZ)
 - [💬 Telegram](https://t.me/+OLTasChvEEthMjBl)
 - [🐦 LifeOS for Obsidian](https://x.com/lifeos_md)
-- [🐦 Twitter](https://x.com/lifeos_md)
 - [📺 Youtube](https://www.youtube.com/@LeYangLin)
 - [🧑‍🔧 Bento](https://bento.me/leyang)
 - [📧 Email](mailto:quanruzhuoxiu@gmail.com)
@@ -86,8 +99,6 @@ Also, I relied on the code from these excellent plugins:
 ## Donations
 
 If this plugin do help you, please buy me a cup of coffee on [buymeacoffee](https://www.buymeacoffee.com/leyang).
-
-In addition, you can also support me in further developing a better LifeOS by purchasing the [LifeOS Pro](https://lifeos.vip/plugin/life-os-pro.html)!
 
 ---
 
