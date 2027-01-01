@@ -62,6 +62,8 @@ Download the vault in your preferred language from the [latest release](https://
 
 Each guide has two linked notes to copy into a separate blank vault. Use the daily note to record what changed. The examples cover different situations.
 
+- [English: learn TypeScript or launch a personal site](examples/en/LifeOS%20Theme%20Vault/Theme%20overview%20walkthrough.md)
+- [简体中文：学习 TypeScript 或发布个人网站](examples/zh-cn/LifeOS%20Theme%20Vault/%E4%B8%BB%E9%A2%98%E6%B1%87%E6%80%BB%E4%B8%8A%E6%89%8B.md)
 - [Obsidian で引っ越しの採寸メモを残す。机は玄関を通る？](examples/ja/README.md)
 - [Fahrradwartung in Obsidian dokumentieren und eine Probefahrt auswerten](examples/de/README.md)
 - [Cómo preparar una clase en Obsidian y saber qué explicar de nuevo](examples/es/README.md)
