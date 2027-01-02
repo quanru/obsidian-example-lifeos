@@ -8,6 +8,18 @@ LifeOS for Obsidian is a free, open-source starter vault by quanru. Capture a ta
 
 Want to try Obsidian without plugins? [Review a meetup in eight Markdown notes](https://lifeos.md/guide/quick-start/meetup). Compare the room capacity with the guest list and decide whether the booking is confirmed. You can also check an answer from Claude Code or Codex against the original notes.
 
+## Check the vault with an AI agent
+
+The sample vault contains synthetic notes you can use to test whether an agent cites the source instead of guessing. Install the open-source [LifeOS Skill](https://github.com/quanru/lifeos-skill), then ask the agent to work read-only:
+
+```sh
+npx skills add quanru/lifeos-skill -a codex
+```
+
+> Read this vault without editing files. Find the unfinished task about the meetup, return its exact text, source filename and line number, then compare the room capacity with the guest list. Mark the booking as unknown if the notes do not confirm it.
+
+Use the original Markdown notes to verify the filename, line number and conclusion. This is a practice check, not a claim that an agent understood every binary attachment.
+
 <a href="https://obsidian.md/blog/2024-goty-winners/">🔥 LifeOS for Obsidian won the third place 🥉 in the Best Templates category at the 2024 Obsidian Gems of the Year awards!</a>
 
 <a href="https://www.producthunt.com/posts/lifeos-template-for-obsidian?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-lifeos&#0045;template&#0045;for&#0045;obsidian" target="_blank">
