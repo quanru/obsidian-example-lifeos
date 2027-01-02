@@ -6,7 +6,21 @@ LifeOS for Obsidian is a free, open-source starter vault by quanru. Capture a ta
 
 [Download the English starter ZIP](https://github.com/quanru/obsidian-example-lifeos/releases/latest/download/LifeOS.zip) · [Choose another language](#download) · [Find the localized folder names](vault-language-map.md)
 
-Want to try Obsidian without plugins? [Review a meetup in eight Markdown notes](https://lifeos.md/guide/quick-start/meetup). Compare the room capacity with the guest list and decide whether the booking is confirmed. You can also check an answer from Claude Code or Codex against the original notes.
+## Try a second brain for studying
+
+Why would a street at 33 °C look cooler on one map than on another? Try answering from your notes a week after reading the report.
+
+[Download four study notes (ZIP)](https://lifeos.md/guide/obsidian-second-brain.zip) or [compare the two legends online](https://lifeos.md/guide/intro/second-brain#check-the-two-legends). The ZIP is a separate exercise with fictional data. It needs no plugins.
+
+1. Extract the ZIP into a new folder and open that folder as a vault in Obsidian.
+2. Open `Start.md`. Follow **Heat map decision** to **City heat report**. Check which figure shows 33 °C in red.
+3. Write a caption, then expand **Check your answer** in the report. Duplicate **Decision template** for your next reading.
+
+For a course with weekly assignments, see the [October 15 journal](examples/en/LifeOS%20Theme%20Vault/0.%20Periodic%20Notes/2026/Daily/10/2026-10-15.md) in the full English starter vault. The tag `#learn/typescript` connects a reading note to an unfinished exercise. The same journal also holds an unrelated website project.
+
+## Try a project without plugins
+
+[Review a meetup in eight Markdown notes](https://lifeos.md/guide/quick-start/meetup). Compare the room capacity with the guest list and decide whether the booking is confirmed. You can also check an answer from Claude Code or Codex against the original notes.
 
 ## Check the vault with an AI agent
 
